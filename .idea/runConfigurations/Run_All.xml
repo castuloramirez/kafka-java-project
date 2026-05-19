@@ -1,0 +1,50 @@
+<!-- Save this file as .idea/runConfigurations/Run_All.xml
+     IntelliJ will pick it up automatically on next project reload. -->
+
+<component name="ProjectRunConfigurationManager">
+
+  <!-- ── 1. Run full demo ─────────────────────────────────────────────────── -->
+  <configuration default="false"
+                 name="▶ Run Full Demo"
+                 type="Application"
+                 factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.kafka.Main"/>
+    <option name="VM_PARAMETERS"   value="--enable-preview"/>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$"/>
+    <module name="kafka-order-processing"/>
+    <method v="2">
+      <option name="Make" enabled="true"/>
+    </method>
+  </configuration>
+
+  <!-- ── 2. Run only the producer ─────────────────────────────────────────── -->
+  <configuration default="false"
+                 name="📤 Producer Only"
+                 type="Application"
+                 factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.kafka.Main"/>
+    <option name="VM_PARAMETERS"   value="--enable-preview"/>
+    <option name="PROGRAM_PARAMETERS" value="--producer-only"/>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$"/>
+    <module name="kafka-order-processing"/>
+    <method v="2">
+      <option name="Make" enabled="true"/>
+    </method>
+  </configuration>
+
+  <!-- ── 3. Run only the consumer ─────────────────────────────────────────── -->
+  <configuration default="false"
+                 name="📥 Consumer Only"
+                 type="Application"
+                 factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.kafka.Main"/>
+    <option name="VM_PARAMETERS"   value="--enable-preview"/>
+    <option name="PROGRAM_PARAMETERS" value="--consumer-only"/>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$"/>
+    <module name="kafka-order-processing"/>
+    <method v="2">
+      <option name="Make" enabled="true"/>
+    </method>
+  </configuration>
+
+</component>

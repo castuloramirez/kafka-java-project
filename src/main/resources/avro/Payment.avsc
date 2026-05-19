@@ -1,0 +1,32 @@
+{
+  "type": "record",
+  "name": "Payment",
+  "namespace": "com.example.kafka.model",
+  "doc": "Represents a payment decision made by the Payment Service.",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "References the Order this payment belongs to."
+    },
+    {
+      "name": "status",
+      "type": {
+        "type": "enum",
+        "name": "PaymentStatus",
+        "symbols": ["APPROVED", "DECLINED", "PENDING"]
+      },
+      "doc": "Result of the payment authorization."
+    },
+    {
+      "name": "pspReference",
+      "type": "string",
+      "doc": "External payment provider reference number."
+    },
+    {
+      "name": "timestamp",
+      "type": "long",
+      "doc": "Epoch milliseconds when the payment was processed."
+    }
+  ]
+}

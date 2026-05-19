@@ -1,0 +1,33 @@
+{
+  "type": "record",
+  "name": "Order",
+  "namespace": "com.example.kafka.model",
+  "doc": "Represents a customer order placed through the Order API.",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "UUID uniquely identifying this order."
+    },
+    {
+      "name": "userId",
+      "type": "string",
+      "doc": "ID of the customer who placed the order."
+    },
+    {
+      "name": "productId",
+      "type": "string",
+      "doc": "SKU or product identifier."
+    },
+    {
+      "name": "amount",
+      "type": "double",
+      "doc": "Order total in USD."
+    },
+    {
+      "name": "timestamp",
+      "type": "long",
+      "doc": "Epoch milliseconds when the order was created."
+    }
+  ]
+}

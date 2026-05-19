@@ -1,0 +1,43 @@
+{
+  "type": "record",
+  "name": "EnrichedOrder",
+  "namespace": "com.example.kafka.model",
+  "doc": "Result of joining Order and Payment streams — used by downstream consumers.",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "The order ID shared by both the order and payment events."
+    },
+    {
+      "name": "userId",
+      "type": "string",
+      "doc": "Customer who placed the order."
+    },
+    {
+      "name": "productId",
+      "type": "string",
+      "doc": "Product ordered."
+    },
+    {
+      "name": "amount",
+      "type": "double",
+      "doc": "Order total."
+    },
+    {
+      "name": "paymentStatus",
+      "type": "string",
+      "doc": "Payment result: APPROVED, DECLINED, or PENDING."
+    },
+    {
+      "name": "pspReference",
+      "type": "string",
+      "doc": "PSP reference from the payment event."
+    },
+    {
+      "name": "enrichedAt",
+      "type": "long",
+      "doc": "Epoch milliseconds when the join was performed."
+    }
+  ]
+}
